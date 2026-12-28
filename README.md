@@ -4,6 +4,7 @@
 
 ## 🚀 Personal Projects I Actually Use
 - **[Instagram Unfollowers Checker](https://markbkiungainstagramunfollowers.vercel.app/)** — My go-to side build for spotting who stopped following back without guessing.
+- **[Daisasa](https://daisasa.vercel.app/)** — A simple peer-to-peer ledger for logging loans, splitting bills, and settling debts without scattered chats or awkward guesswork.
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/profile.php?id=100091825044163) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/heismarkbkiunga) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/markbriankiungakamau)
